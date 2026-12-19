@@ -1,0 +1,84 @@
+{
+  "hero": {
+    "eyebrow": "OUR STORY",
+    "title": "Silver jewellery,",
+    "accent": "made to be worn.",
+    "intro": "An Indian destination for silver ornaments, gifts and festive pieces, chosen with care.",
+    "image": "src/assets/images/silver/about-hero.jpg",
+    "imageAlt": "Close-up of handcrafted Indian silver filigree bangle, floral payal anklet with ghungroo bells, and silver chains"
+  },
+  "aboutBlock": {
+    "eyebrow": "ABOUT US",
+    "title": "Sri Srinivasa Padmavathi Jewellers",
+    "image": "src/assets/images/brand-logo.jpg",
+    "imageAlt": "Sri Srinivasa Padmavathi Jewellers logo",
+    "caption": "SRI SRINIVASA PADMAVATHI JEWELLERS",
+    "paragraphs": [
+      {
+        "text": "Sri Srinivasa Padmavathi Jewellers is a silver jewellery store in India. We offer anklets, chains, bracelets, rings, bangles and pooja articles for everyday wear, festivals, weddings and gifting."
+      },
+      {
+        "text": "Every piece is chosen for its finish, comfort and value. Our team helps you choose by occasion, weight and budget."
+      }
+    ],
+    "links": [
+      {
+        "label": "Get in touch",
+        "to": "/contact",
+        "style": "primary"
+      },
+      {
+        "label": "Get directions",
+        "hrefKey": "directionsUrl",
+        "external": true,
+        "style": "secondary"
+      }
+    ]
+  },
+  "highlights": [
+    {
+      "label": "SILVER RANGE",
+      "text": "Anklets, chains, rings, bangles, pooja items"
+    },
+    {
+      "label": "HONEST GUIDANCE",
+      "text": "Help choosing by occasion and budget"
+    },
+    {
+      "label": "VISIT US",
+      "text": "India"
+    }
+  ],
+  "whyChoose": {
+    "eyebrow": "OUR APPROACH",
+    "title": "What guides",
+    "accent": "every piece",
+    "intro": "A considered approach to choosing, pricing and service.",
+    "cards": [
+      {
+        "title": "Clear purity",
+        "description": "Clear information about the silver purity of each piece."
+      },
+      {
+        "title": "Everyday designs",
+        "description": "Light, comfortable pieces for daily wear."
+      },
+      {
+        "title": "Festive and pooja",
+        "description": "Silver articles for festivals, rituals and gifting."
+      },
+      {
+        "title": "Gifts for every occasion",
+        "description": "Weddings, birthdays, new-born and housewarming."
+      },
+      {
+        "title": "Fair pricing",
+        "description": "Clear, weight-based pricing."
+      },
+      {
+        "title": "Personal guidance",
+        "description": "Help choosing the right piece for your budget."
+      }
+    ]
+  }
+}

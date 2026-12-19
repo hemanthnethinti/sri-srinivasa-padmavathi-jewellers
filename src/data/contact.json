@@ -1,0 +1,46 @@
+{
+  "hero": {
+    "eyebrow": "CONTACT",
+    "title": "We're here",
+    "accent": "to help.",
+    "intro": "Questions about designs, prices or a store visit? Call or message us on WhatsApp.",
+    "image": "src/assets/images/silver/contact-hero.jpg",
+    "imageAlt": "Three sterling silver rings resting on warm travertine stone and ivory suede"
+  },
+  "getInTouch": {
+    "eyebrow": "GET IN TOUCH",
+    "titleLine1": "Let's start",
+    "titleLine2": "a conversation.",
+    "intro": "Tell us what you are looking for and our team will help.",
+    "whatsappLabel": "Chat on WhatsApp",
+    "phoneLabel": "PHONE",
+    "phoneHint": "(tap to call)",
+    "emailLabel": "EMAIL",
+    "hoursLabel": "OPENING HOURS",
+    "storeLabel": "VISIT OUR STORE",
+    "directionsLabel": "Get directions",
+    "formEyebrow": "SEND A MESSAGE",
+    "formTitle": "How can we",
+    "formTitleAccent": "help?",
+    "formIntro": "Share a few details and continue your enquiry in WhatsApp.",
+    "nameLabel": "Name",
+    "nameRequiredLabel": "Name *",
+    "namePlaceholder": "Your name",
+    "phoneFieldLabel": "Phone",
+    "phoneRequiredLabel": "Phone *",
+    "phonePlaceholder": "Your phone number",
+    "messageLabel": "Message",
+    "messagePlaceholder": "Tell us how we can help",
+    "sendLabel": "Send enquiry via WhatsApp",
+    "note": "No information is submitted to this website. Your message opens in WhatsApp.",
+    "whatsappDefaultMessage": "Hello, I'd like to know more about your silver jewellery.",
+    "whatsappFormIntro": "Hello, I'd like to enquire about silver jewellery.",
+    "emptyValueFallback": "—"
+  },
+  "form": {
+    "nameRequired": "Please enter your name.",
+    "phoneRequired": "Please enter your phone number.",
+    "phonePattern": "[+0-9()\\s-]{8,20}",
+    "phonePatternMessage": "Enter a valid phone number."
+  }
+}

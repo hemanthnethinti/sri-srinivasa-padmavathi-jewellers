@@ -1,0 +1,24 @@
+{
+  "default": {
+    "eyebrow": "LET'S FIND YOUR PIECE",
+    "heading": "Silver Jewellery",
+    "accent": "for Every Occasion",
+    "intro": "Connect with our team for silver jewellery questions or a store visit.",
+    "buttonLabel": "Chat with us on WhatsApp",
+    "whatsappMessage": "Hello, I'd like to know more about your silver jewellery."
+  },
+  "pages": {
+    "/": {
+      "heading": "Silver Jewellery",
+      "accent": "for Every Occasion"
+    },
+    "/about": {
+      "heading": "Visit Our",
+      "accent": "India Store"
+    },
+    "/contact": {
+      "heading": "Let's Find",
+      "accent": "the Right Piece"
+    }
+  }
+}

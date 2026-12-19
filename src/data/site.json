@@ -1,0 +1,131 @@
+{
+  "brand": {
+    "fullName": "Sri Srinivasa Padmavathi Jewellers",
+    "shortName": "Sri Srinivasa Padmavathi",
+    "topLine": "Sri Srinivasa",
+    "mainLine": "Padmavathi Jewellers",
+    "tagline": "Silver Jewellery",
+    "monogramImage": "/images/ssp-monogram.jpg",
+    "monogramAlt": "Sri Srinivasa Padmavathi Jewellers monogram",
+    "homeAriaSuffix": "Home"
+  },
+  "nav": {
+    "primaryAriaLabel": "Primary navigation",
+    "mobileAriaLabel": "Mobile navigation",
+    "openMenuLabel": "Open navigation menu",
+    "closeMenuLabel": "Close navigation menu",
+    "closeDrawerLabel": "Close menu",
+    "callNowLabel": "Call Now",
+    "links": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "About Us",
+        "href": "/about"
+      },
+      {
+        "label": "Contact Us",
+        "href": "/contact"
+      }
+    ]
+  },
+  "contact": {
+    "whatsappNumber": "919346980005",
+    "whatsappGreeting": "Hello, I'd like to know more about your silver jewellery.",
+    "whatsappButtonLabel": "WhatsApp",
+    "phone": "+91 93469 80005",
+    "phoneHref": "tel:+919346980005",
+    "phoneLabel": "PHONE",
+    "email": "sspjofficial@gmail.com",
+    "emailLabel": "EMAIL",
+    "address": "Flat-101, Saraswathi Avenue, Beside Sri Chaitanya College, New Colony, Srikakulam, Andhra Pradesh, India",
+    "addressLabel": "VISIT OUR STORE",
+    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Flat-101+Saraswathi+Avenue+Beside+Sri+Chaitanya+College+New+Colony+Srikakulam+Andhra+Pradesh+India",
+    "directionsLabel": "Get directions ↗",
+    "hours": [
+      {
+        "days": "Monday – Saturday",
+        "time": "10:00 AM – 8:30 PM"
+      },
+      {
+        "days": "Sunday",
+        "time": "11:00 AM – 2:00 PM"
+      }
+    ]
+  },
+  "footer": {
+    "brand": {
+      "fullName": "Sri Srinivasa Padmavathi Jewellers",
+      "topLine": "Sri Srinivasa",
+      "mainLine": "Padmavathi Jewellers",
+      "monogramImage": "/images/ssp-monogram.jpg",
+      "monogramAlt": "Sri Srinivasa Padmavathi Jewellers monogram",
+      "blurb": "Silver jewellery for everyday wear, festivals and gifting, chosen with care in India."
+    },
+    "social": {
+      "noteTemplate": "{label}: {handle}",
+      "channels": [
+        {
+          "id": "instagram",
+          "label": "Instagram",
+          "handle": "@sspj_official",
+          "href": "https://www.instagram.com/sspj_official/"
+        },
+        {
+          "id": "facebook",
+          "label": "Facebook",
+          "handle": "Sri Srinivasa Padmavathi Jewellers",
+          "href": "https://www.facebook.com/profile.php?id=61596951806690"
+        },
+        {
+          "id": "x",
+          "label": "X (Twitter)",
+          "handle": "@sspj_official"
+        },
+        {
+          "id": "youtube",
+          "label": "YouTube",
+          "handle": "Sri Srinivasa Padmavathi Jewellers"
+        }
+      ]
+    },
+    "columns": {
+      "company": {
+        "title": "Company",
+        "links": [
+          {
+            "label": "Home",
+            "to": "/"
+          },
+          {
+            "label": "About Us",
+            "to": "/about"
+          },
+          {
+            "label": "Contact Us",
+            "to": "/contact"
+          }
+        ]
+      },
+      "getInTouch": {
+        "title": "Get in Touch"
+      }
+    },
+    "bottomBar": {
+      "copyright": "© 2026 Sri Srinivasa Padmavathi Jewellers. All rights reserved.",
+      "poweredBy": {
+        "label": "Powered by",
+        "name": "VJ Marketing Company",
+        "url": "https://vjmarketingcompany.com/"
+      },
+      "backToTop": "Back to top ↑"
+    }
+  },
+  "notFound": {
+    "eyebrow": "404",
+    "heading": "This page could not be found",
+    "linkLabel": "Return home"
+  }
+}

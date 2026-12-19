@@ -1,0 +1,65 @@
+@layer components {
+  .eyebrow {
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1.35;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #806129;
+  }
+
+  .h1-hero {
+    font-family: var(--font-heading);
+    font-size: clamp(2.8rem, 6vw, 5.5rem);
+    font-weight: 500;
+    line-height: 0.98;
+  }
+
+  .h2-section {
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 500;
+    line-height: 1.08;
+  }
+
+  .h2-section em,
+  .h2-section .accent,
+  .accent {
+    color: var(--color-gold-hover);
+    font-style: italic;
+  }
+
+  .h3-card {
+    font-family: var(--font-heading);
+    font-size: clamp(1.4rem, 1.2rem + 0.5vw, 1.6rem);
+    font-weight: 500;
+    line-height: 1.2;
+  }
+
+  .intro {
+    max-width: 56ch;
+    font-family: var(--font-body);
+    font-size: clamp(1.05rem, 1rem + 0.2vw, 1.15rem);
+    font-weight: 400;
+    line-height: 1.65;
+    color: var(--color-stone);
+  }
+
+  .body-copy {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+
+  .brand-wordmark {
+    font-family: var(--font-heading);
+    font-weight: 500;
+  }
+
+  button,
+  nav a,
+  label {
+    font-family: var(--font-body);
+  }
+}

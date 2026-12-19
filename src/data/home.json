@@ -1,0 +1,182 @@
+{
+  "hero": {
+    "eyebrow": "SILVER JEWELLERY · INDIA",
+    "bottomStrip": "SILVER JEWELLERY STORE — INDIA",
+    "callNowLabel": "Call Now",
+    "whatsappLabel": "Chat on WhatsApp",
+    "prevSlideLabel": "Previous hero slide",
+    "nextSlideLabel": "Next hero slide",
+    "slideDotLabel": "Go to slide",
+    "trustBadges": [
+      {
+        "label": "Clear purity details",
+        "icon": "ShieldCheck"
+      },
+      {
+        "label": "Honest pricing",
+        "icon": "Tag"
+      },
+      {
+        "label": "Friendly guidance",
+        "icon": "HeartHandshake"
+      }
+    ],
+    "slides": [
+      {
+        "badge": "Everyday Silver",
+        "heading": "Simple Silver,",
+        "accent": "Worn Every Day",
+        "description": "Light anklets, chains and rings for daily wear.",
+        "image": "src/assets/images/silver/hero-1.jpg",
+        "alt": "Everyday silver anklets, chain pendant, and plain silver rings on warm travertine stone",
+        "objectPosition": "object-[center_22%]"
+      },
+      {
+        "badge": "Wholesale & Bulk Orders",
+        "heading": "Silver for",
+        "accent": "Growing Businesses",
+        "description": "Explore silver jewellery collections for bulk orders and business enquiries.",
+        "image": "src/assets/images/silver/chains.jpg",
+        "alt": "Silver chains and bracelets arranged as a wholesale jewellery collection",
+        "objectPosition": "object-center"
+      },
+      {
+        "badge": "Retailer Partnerships",
+        "heading": "Let’s Grow",
+        "accent": "Together",
+        "description": "Partner with us for silver jewellery collections and retail business enquiries.",
+        "image": "src/assets/images/silver/bangles.jpg",
+        "alt": "Traditional silver bangles and kadas displayed as a jewellery retailer collection",
+        "objectPosition": "object-center"
+      }
+    ]
+  },
+  "collections": {
+    "eyebrow": "01 / OUR COLLECTION",
+    "title": "What we",
+    "accent": "offer.",
+    "intro": "From daily-wear pieces to festive and pooja silver, find what suits the occasion.",
+    "cards": [
+      {
+        "title": "Anklets",
+        "text": "Light and traditional designs for daily and festive wear.",
+        "image": "src/assets/images/silver/anklets.jpg",
+        "imageAlt": "Pair of traditional Indian silver payal anklets with ghungroo bells on a dark slate surface"
+      },
+      {
+        "title": "Chains & Bracelets",
+        "text": "Simple, sturdy pieces for men, women and children.",
+        "image": "src/assets/images/silver/chains.jpg",
+        "imageAlt": "Collection of sterling silver chains and link bracelets arranged on warm beige stone"
+      },
+      {
+        "title": "Rings",
+        "text": "Plain, stone-set and adjustable styles.",
+        "image": "src/assets/images/silver/rings.jpg",
+        "imageAlt": "Plain silver band, solitaire stone silver ring, and carved oxidised silver ring on travertine stone"
+      },
+      {
+        "title": "Bangles & Kadas",
+        "text": "Classic designs for gifting and celebrations.",
+        "image": "src/assets/images/silver/bangles.jpg",
+        "imageAlt": "Traditional Indian silver bangles and carved kadas stacked on cream linen and travertine stone"
+      },
+      {
+        "title": "Pooja Articles",
+        "text": "Coming soon",
+        "image": "",
+        "imageAlt": "",
+        "comingSoon": true
+      },
+      {
+        "title": "Gifts",
+        "text": "Coming soon",
+        "image": "",
+        "imageAlt": "",
+        "comingSoon": true
+      }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "02 / WHY CHOOSE US",
+    "title": "Silver you",
+    "accent": "can trust.",
+    "intro": "Clear information, fair pricing and friendly guidance from your first visit.",
+    "cards": [
+      {
+        "title": "Clear purity details",
+        "description": "We share the silver purity and weight of each piece so you know what you are buying.",
+        "icon": "Shield"
+      },
+      {
+        "title": "Fair pricing",
+        "description": "Transparent, weight-based pricing with no surprises.",
+        "icon": "Gem"
+      },
+      {
+        "title": "A choice for every budget",
+        "description": "From light everyday pieces to statement and gifting silver.",
+        "icon": "Sparkles"
+      },
+      {
+        "title": "Friendly guidance",
+        "description": "Our team helps you choose by occasion and budget.",
+        "icon": "Users"
+      }
+    ]
+  },
+  "occasions": {
+    "eyebrow": "03 / OCCASIONS",
+    "title": "For every",
+    "accent": "moment.",
+    "intro": "The right piece makes any occasion feel special.",
+    "tiles": [
+      {
+        "title": "Daily Wear",
+        "image": "src/assets/images/silver/occasion-1.jpg",
+        "imageAlt": "Minimal sterling silver chain bracelet, stud earrings, and slim band ring on cream linen"
+      },
+      {
+        "title": "Festivals",
+        "image": "src/assets/images/silver/occasion-2.jpg",
+        "imageAlt": "Oxidised silver temple choker necklace and matching tiered jhumka earrings on beige handloom silk"
+      },
+      {
+        "title": "Pooja & Rituals",
+        "image": "",
+        "imageAlt": "",
+        "comingSoon": true
+      },
+      {
+        "title": "Weddings",
+        "image": "src/assets/images/silver/occasion-3.jpg",
+        "imageAlt": "Intricate handcrafted silver filigree bangle and floral payal anklet on dark slate"
+      },
+      {
+        "title": "Birthdays",
+        "image": "",
+        "imageAlt": "",
+        "comingSoon": true
+      }
+    ]
+  },
+  "storyTeaser": {
+    "eyebrow": "04 / OUR STORY",
+    "title": "Chosen with",
+    "accent": "care.",
+    "intro": "Sri Srinivasa Padmavathi Jewellers is a silver jewellery store in India. Learn how we choose every piece.",
+    "linkLabel": "Read our story",
+    "linkTo": "/about"
+  },
+  "visitUs": {
+    "eyebrow": "05 / VISIT US",
+    "title": "Visit our",
+    "accent": "store.",
+    "intro": "Come and see the collection in person.",
+    "addressLabel": "ADDRESS",
+    "phoneLabel": "PHONE",
+    "hoursLabel": "OPENING HOURS",
+    "directionsLabel": "Get directions",
+    "callNowLabel": "Call Now"
+  }
+}
